@@ -1,0 +1,12 @@
+2026-04-22 00:58:52,461 | INFO | BinanceFuturesTestnetClient | Binance request | method=GET url=https://testnet.binancefuture.com/fapi/v1/ping
+2026-04-22 00:58:53,360 | INFO | BinanceFuturesTestnetClient | Binance response | status_code=200 body={}
+2026-04-22 00:58:53,365 | INFO | OrderService | Submitting order | params={'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': '0.001', 'newOrderRespType': 'RESULT'}
+2026-04-22 00:58:53,366 | INFO | BinanceFuturesTestnetClient | Binance request | method=POST url=https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=BUY&type=MARKET&quantity=0.001&newOrderRespType=RESULT&timestamp=1776799733366&signature=[REDACTED]
+2026-04-22 00:58:54,260 | INFO | BinanceFuturesTestnetClient | Binance response | status_code=200 body={"orderId":13058725026,"symbol":"BTCUSDT","status":"FILLED","price":"0.00","avgPrice":"75777.700000","origQty":"0.0010","executedQty":"0.0010","cumQuote":"75.777700","type":"MARKET","side":"BUY","positionSide":"BOTH"}
+2026-04-22 00:58:54,265 | INFO | cli | Order completed successfully | order_id=13058725026
+2026-04-22 01:00:39,316 | INFO | BinanceFuturesTestnetClient | Binance request | method=GET url=https://testnet.binancefuture.com/fapi/v1/ping
+2026-04-22 01:00:40,273 | INFO | BinanceFuturesTestnetClient | Binance response | status_code=200 body={}
+2026-04-22 01:00:40,291 | INFO | OrderService | Submitting order | params={'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'quantity': '0.001', 'newOrderRespType': 'RESULT', 'price': '90000', 'timeInForce': 'GTC'}
+2026-04-22 01:00:40,292 | INFO | BinanceFuturesTestnetClient | Binance request | method=POST url=https://testnet.binancefuture.com/fapi/v1/order?symbol=BTCUSDT&side=SELL&type=LIMIT&quantity=0.001&newOrderRespType=RESULT&price=90000&timeInForce=GTC&timestamp=1776799840292&signature=[REDACTED]
+2026-04-22 01:00:41,058 | INFO | BinanceFuturesTestnetClient | Binance response | status_code=200 body={"orderId":13058729556,"symbol":"BTCUSDT","status":"NEW","price":"90000.00","avgPrice":"0.00","origQty":"0.0010","executedQty":"0.0000","cumQuote":"0.000000","type":"LIMIT","side":"SELL","positionSide":"BOTH"}
+2026-04-22 01:00:41,068 | INFO | cli | Order completed successfully | order_id=13058729556
